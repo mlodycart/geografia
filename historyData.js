@@ -32,7 +32,7 @@ const historyData = [
     { id: "26", category: "Surowce", title: "Surowce skalne (granity, wapienie, piasek, żwir, gliny, kaolin)", titleKeywords: ["surowce skalne", "skalne"], desc: "Zastosowanie: budownictwo, drogownictwo, produkcja betonu, szkła, ceramiki budowlanej i porcelany", descKeywords: ["budownictwo", "drogownictwo", "beton", "szklo", "ceramika", "porcelana"] },
 
     // RZEŹBA TERENU I WYSOKOŚCI
-    { id: "27", category: "Rzeźba terenu", title: "Najwyższy i najniższy punkt Polski", titleKeywords: ["najwyzszy szczyt", "najnizszy punkt"], desc: "Najwyższy: Rysy (2499 m n.p.m. w podręczniku); Najniższy: Raczki Elbląskie (-1,8 m p.p.m.)", descKeywords: ["rysy", "2499", "raczki elblaskie", "-1,8"] },
+    { id: "27", category: "Rzeźba terenu", title: "Najwyższy i najniższy punkt Polski", titleKeywords: ["najwyzszy szczyt", "najnizszy punkt"], desc: "Najwyższy: Rysy (2499 m n.p.m. w podręczniku); Najniższy: Marzęcino (Ż.W.) (-2,2 m p.p.m.)", descKeywords: ["rysy", "2499", "raczki elblaskie", "-1,8"] },
     { id: "28", category: "Rzeźba terenu", title: "Średnia wysokość Polski", titleKeywords: ["srednia wysokosc"], desc: "173 m n.p.m.", descKeywords: ["173"] },
     { id: "29", category: "Rzeźba terenu", title: "Pasowy układ rzeźby terenu (6 pasów od N do S)", titleKeywords: ["pasowy uklad", "pasy rzezby"], desc: "1. Pas pobrzeży, 2. Pas pojezierzy, 3. Pas nizin, 4. Pas wyżyn, 5. Pas kotlin, 6. Pas gór (Sudety i Karpaty)", descKeywords: ["pobrzezy", "pojezierzy", "nizin", "wyzyn", "kotlin", "gor"] },
 
